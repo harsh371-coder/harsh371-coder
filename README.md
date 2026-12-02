@@ -1,32 +1,33 @@
-Hi, I'm Harsh Agarwal 👋
+# Hi, I'm Harsh Agarwal 👋
 
-CS undergrad @ Bennett University ('28) building applied ML systems that ship, from model to working interface.
-Focus: GenAI, Agentic AI · multi-agent LLM pipelines · full-stack ML apps
+**Computer Science undergraduate · Bennett University ('28)**
 
-📍 Greater Noida, India · 🎯 Open to SWE / ML internships
+Building applied AI systems, from model experiments to working interfaces. Focused on Generative AI, agentic AI, multimodal learning and software engineering. Open to SWE and ML internships.
 
-[Portfolio](https://harsh-portfolio-x2ld.onrender.com) · [LinkedIn](https://www.linkedin.com/in/harsh-agarwal-891945318/) · [Email](mailto:connect.harsh76@gmail.com) 
+[Portfolio](https://harsh-portfolio-x2ld.onrender.com) · [LinkedIn](https://www.linkedin.com/in/harsh-agarwal-891945318/) · [Email](mailto:connect.harsh76@gmail.com)
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-Featured projects
+## Featured projects
 
-| Project | What it does | Proof | Stack |
+| Project | Problem and approach | Explore |
+| --- | --- | --- |
+| **CampusOne AI** | Team-built university assistant using document retrieval, intent routing and grounded answers | [Backend](https://github.com/harsh371-coder/CampusoneAi/tree/feature/integration) · [Frontend](https://github.com/harsh371-coder/CampusoneAi/tree/frontend) |
+| **FakeCheck** | Team-built multimodal content verification: image-text entailment, misinformation classification and video manipulation detection | [Repository](https://github.com/harsh371-coder/Multimodal-NLP-for-Deepfake-Detection-and-Explainable-Content-Verification) |
+| **Multi-Agent Research System** | Search, read, write and critique research pipeline | [Repository](https://github.com/harsh371-coder/Multi-Agent-Research-System) · [Demo](https://multi-agent-research-system-jkhdtyuzndnuyds66w2kiz.streamlit.app/) |
+| **MediScan AI** | Brain, cardiac and prostate MRI segmentation | [Repository](https://github.com/harsh371-coder/Medical-Image-Analysis) |
+| **Vartalaap** | Multi-user Java chat with private/group messaging and file sharing | [Repository](https://github.com/harsh371-coder/java-chat-application) |
+| **Automata Simulator** | Finite automata algorithms and visualization | [Repository](https://github.com/harsh371-coder/dfa-simulator) |
 
-| [MediScan AI](https://github.com/harsh371-coder/Medical-Image-Analysis) | MRI tumor segmentation across brain, cardiac and prostate | Dice 0.87 / IoU 0.79 · 5 CNN architectures benchmarked | TensorFlow, Keras, DeepLabV3+ 
+## Technical toolkit
 
-| [Multi-Agent Research System](https://github.com/harsh371-coder/Multi-Agent-Research-System) · [live demo](https://multi-agent-research-system-jkhdtyuzndnuyds66w2kiz.streamlit.app/) | Search → read → write → critique pipeline that ends with a critic score | Deployed on Streamlit | LangChain, LangGraph, Gemini AI, Tavily 
+- **Languages:** Python, Java, SQL
+- **AI/ML:** TensorFlow, Keras, scikit-learn, LangChain, LangGraph, Mistral AI
+- **Applied AI:** RAG, multi-agent workflows, computer vision, model evaluation
+- **Data and development:** Pandas, NumPy, Matplotlib, Power BI, MySQL, Git
 
-| [Vartalaap](https://github.com/harsh371-coder/java-chat-application) | Multi-user chat with private and group messaging and file sharing | Multithreaded TCP server, Swing GUI | Java |
+## Learning and engineering practice
 
-Tech Arsenal
+Exploring reproducible ML workflows through [MLOps coursework](https://github.com/harsh371-coder?tab=repositories&q=Mlops-Assignment), testing and documentation. Team projects retain their original contributor attribution.
 
-Languages: Python · Java · SQL
-
-ML / GenAI TensorFlow · Keras · scikit-learn · LangChain · LangGraph · Mistral AI
-
-Data & tools: Pandas · NumPy · Matplotlib · Power BI · MySQL · Git
-
-Currently
-
-Working on Campusone AI a multiagent chatbot system for all your queries, build using RAG pipelines
+Based in Greater Noida, India.
