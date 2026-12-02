@@ -17,7 +17,7 @@ Building applied AI systems, from model experiments to working interfaces. Focus
 | **Multi-Agent Research System** | Search, read, write and critique research pipeline | [Repository](https://github.com/harsh371-coder/Multi-Agent-Research-System) · [Demo](https://multi-agent-research-system-jkhdtyuzndnuyds66w2kiz.streamlit.app/) |
 | **MediScan AI** | Brain, cardiac and prostate MRI segmentation | [Repository](https://github.com/harsh371-coder/Medical-Image-Analysis) |
 | **Vartalaap** | Multi-user Java chat with private/group messaging and file sharing | [Repository](https://github.com/harsh371-coder/java-chat-application) |
-| **Automata Simulator** | Epsilon NFA to DFA Conversion Simulator | [Repository](https://github.com/harsh371-coder/dfa-simulator) · [Demo](· [Demo](https://multi-agent-research-system-jkhdtyuzndnuyds66w2kiz.streamlit.app/) |) |
+| **Automata Simulator** | Epsilon NFA to DFA Conversion Simulator | [Repository](https://github.com/harsh371-coder/dfa-simulator) · [Demo](https://multi-agent-research-system-jkhdtyuzndnuyds66w2kiz.streamlit.app/) | 
 
 ## Technical toolkit
 
