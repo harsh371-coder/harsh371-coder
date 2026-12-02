@@ -12,12 +12,12 @@ Building applied AI systems, from model experiments to working interfaces. Focus
 
 | Project | Problem and approach | Explore |
 | --- | --- | --- |
-| **CampusOne AI** | Team-built university assistant using document retrieval, intent routing and grounded answers | [Backend](https://github.com/harsh371-coder/CampusoneAi/tree/feature/integration) · [Frontend](https://github.com/harsh371-coder/CampusoneAi/tree/frontend) |
+| **CampusOne AI** | Team-built university assistant using document retrieval, intent routing and grounded answers | [Repository](https://github.com/harsh371-coder/CampusoneAi) · [Demo](https://campusone-frontend-4ilp.onrender.com/) |
 | **FakeCheck** | Team-built multimodal content verification: image-text entailment, misinformation classification and video manipulation detection | [Repository](https://github.com/harsh371-coder/Multimodal-NLP-for-Deepfake-Detection-and-Explainable-Content-Verification) |
 | **Multi-Agent Research System** | Search, read, write and critique research pipeline | [Repository](https://github.com/harsh371-coder/Multi-Agent-Research-System) · [Demo](https://multi-agent-research-system-jkhdtyuzndnuyds66w2kiz.streamlit.app/) |
 | **MediScan AI** | Brain, cardiac and prostate MRI segmentation | [Repository](https://github.com/harsh371-coder/Medical-Image-Analysis) |
 | **Vartalaap** | Multi-user Java chat with private/group messaging and file sharing | [Repository](https://github.com/harsh371-coder/java-chat-application) |
-| **Automata Simulator** | Finite automata algorithms and visualization | [Repository](https://github.com/harsh371-coder/dfa-simulator) |
+| **Automata Simulator** | Epsilon NFA to DFA Conversion Simulator | [Repository](https://github.com/harsh371-coder/dfa-simulator) · [Demo](· [Demo](https://multi-agent-research-system-jkhdtyuzndnuyds66w2kiz.streamlit.app/) |) |
 
 ## Technical toolkit
 
